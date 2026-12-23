@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar for Yohannes Kebede">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7f5"/>
+      <stop offset="100%" stop-color="#d8e6dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#bg5)"/>
+  <path d="M24 114c4-22 18-32 36-32s32 10 36 32" fill="#1b4326"/>
+  <rect x="52" y="68" width="16" height="16" rx="7" fill="#78472a"/>
+  <circle cx="60" cy="52" r="22" fill="#855031"/>
+  <path d="M38 47c0-15 10-24 22-24s22 9 22 24c-5-5-13-8-22-8s-17 3-22 8z" fill="#1e293b"/>
+  <path d="M46 66c3 6 9 9 14 9s11-3 14-9" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="52" cy="52" r="2.2" fill="#0f172a"/>
+  <circle cx="68" cy="52" r="2.2" fill="#0f172a"/>
+  <path d="M54 62c3.5 2.5 8.5 2.5 12 0" fill="none" stroke="#3f1a0a" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar for Tigist Worku">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef6f0"/>
+      <stop offset="100%" stop-color="#b8d8c1"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#bg8)"/>
+  <ellipse cx="60" cy="48" rx="28" ry="26" fill="#1e293b"/>
+  <path d="M24 114c5-22 18-32 36-32s31 10 36 32" fill="#2e6f40"/>
+  <rect x="52" y="68" width="16" height="16" rx="7" fill="#925836"/>
+  <circle cx="60" cy="53" r="21" fill="#a26642"/>
+  <path d="M40 49c3-11 11-17 20-17s17 6 20 17c-6-5-13-7-20-7s-14 2-20 7z" fill="#1e293b"/>
+  <circle cx="52" cy="54" r="2.2" fill="#0f172a"/>
+  <circle cx="68" cy="54" r="2.2" fill="#0f172a"/>
+  <path d="M53 63c4 3 10 3 14 0" fill="none" stroke="#522611" stroke-width="2.3" stroke-linecap="round"/>
+</svg>

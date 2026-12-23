@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar for Dawit Mekonnen">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef6f0"/>
+      <stop offset="100%" stop-color="#cde6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#bg1)"/>
+  <path d="M24 114c4-22 18-32 36-32s32 10 36 32" fill="#2e6f40"/>
+  <path d="M47 82l13 10 13-10" fill="#ffffff" opacity="0.92"/>
+  <rect x="52" y="68" width="16" height="16" rx="7" fill="#7c4a2d"/>
+  <circle cx="60" cy="52" r="22" fill="#8d5534"/>
+  <path d="M38 48c0-15 10-25 22-25s22 10 22 25c-4-7-12-10-22-10s-18 3-22 10z" fill="#1e293b"/>
+  <circle cx="52" cy="52" r="2.3" fill="#0f172a"/>
+  <circle cx="68" cy="52" r="2.3" fill="#0f172a"/>
+  <path d="M53 62c4 3 10 3 14 0" fill="none" stroke="#451a03" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

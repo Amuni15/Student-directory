@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar for Bereket Alemu">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f2"/>
+      <stop offset="100%" stop-color="#cbe3d1"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#bg3)"/>
+  <path d="M24 114c4-22 18-32 36-32s32 10 36 32" fill="#193f24"/>
+  <rect x="52" y="68" width="16" height="16" rx="7" fill="#6f4128"/>
+  <circle cx="60" cy="52" r="22" fill="#7d4a2e"/>
+  <path d="M38 46c1-14 10-23 22-23s21 9 22 23c-7-4-14-6-22-6s-15 2-22 6z" fill="#111827"/>
+  <rect x="44" y="47" width="14" height="10" rx="4" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <rect x="62" y="47" width="14" height="10" rx="4" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <line x1="58" y1="52" x2="62" y2="52" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="51" cy="52" r="2" fill="#0f172a"/>
+  <circle cx="69" cy="52" r="2" fill="#0f172a"/>
+  <path d="M53 63c4 2.5 10 2.5 14 0" fill="none" stroke="#3b1808" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

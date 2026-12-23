@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar for Samuel Bekele">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f9f6"/>
+      <stop offset="100%" stop-color="#cee5d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#bg7)"/>
+  <path d="M24 114c4-22 18-32 36-32s32 10 36 32" fill="#245832"/>
+  <rect x="52" y="68" width="16" height="16" rx="7" fill="#6b3e26"/>
+  <circle cx="60" cy="52" r="22" fill="#7a482c"/>
+  <path d="M38 45c2-13 11-22 22-22s20 9 22 22c-6-3-14-5-22-5s-16 2-22 5z" fill="#0f172a"/>
+  <circle cx="52" cy="52" r="2.3" fill="#0f172a"/>
+  <circle cx="68" cy="52" r="2.3" fill="#0f172a"/>
+  <path d="M53 62c4 3 10 3 14 0" fill="none" stroke="#3b1808" stroke-width="2.3" stroke-linecap="round"/>
+</svg>

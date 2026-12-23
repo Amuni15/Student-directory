@@ -1,0 +1,68 @@
+const initialStudents = [
+  {
+    id: 1,
+    studentId: "ugr/37545/17",
+    fullName: "Dawit Mekonnen",
+    email: "dawit.mekonnen@astu-bootcamp.edu.et",
+    course: "Frontend Development",
+    avatar: "/avatars/dawit-mekonnen.svg",
+  },
+  {
+    id: 2,
+    studentId: "ugr/37546/17",
+    fullName: "Selamawit Tesfaye",
+    email: "selamawit.tesfaye@astu-bootcamp.edu.et",
+    course: "UI/UX Design",
+    avatar: "/avatars/selamawit-tesfaye.svg",
+  },
+  {
+    id: 3,
+    studentId: "ugr/37547/17",
+    fullName: "Bereket Alemu",
+    email: "bereket.alemu@astu-bootcamp.edu.et",
+    course: "Full Stack Development",
+    avatar: "/avatars/bereket-alemu.svg",
+  },
+  {
+    id: 4,
+    studentId: "ugr/37548/17",
+    fullName: "Hanna Girma",
+    email: "hanna.girma@astu-bootcamp.edu.et",
+    course: "Frontend Development",
+    avatar: "/avatars/hanna-girma.svg",
+  },
+  {
+    id: 5,
+    studentId: "ugr/37549/17",
+    fullName: "Yohannes Kebede",
+    email: "yohannes.kebede@astu-bootcamp.edu.et",
+    course: "Backend Development",
+    avatar: "/avatars/yohannes-kebede.svg",
+  },
+  {
+    id: 6,
+    studentId: "ugr/37550/17",
+    fullName: "Mekdes Hailu",
+    email: "mekdes.hailu@astu-bootcamp.edu.et",
+    course: "Data Science",
+    avatar: "/avatars/mekdes-hailu.svg",
+  },
+  {
+    id: 7,
+    studentId: "ugr/37551/17",
+    fullName: "Samuel Bekele",
+    email: "samuel.bekele@astu-bootcamp.edu.et",
+    course: "Cybersecurity",
+    avatar: "/avatars/samuel-bekele.svg",
+  },
+  {
+    id: 8,
+    studentId: "ugr/37552/17",
+    fullName: "Tigist Worku",
+    email: "tigist.worku@astu-bootcamp.edu.et",
+    course: "Full Stack Development",
+    avatar: "/avatars/tigist-worku.svg",
+  },
+];
+
+export default initialStudents;
